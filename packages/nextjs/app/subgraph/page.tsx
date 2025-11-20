@@ -4,7 +4,7 @@ import {
   QueryClient,
 } from "@tanstack/react-query";
 import { gql, request } from "graphql-request";
-import SubgraphData from "../components/SubgraphData";
+import SubgraphData from "./components/SubgraphData";
 
 const query = gql`
   {
@@ -44,11 +44,7 @@ const query = gql`
       blockTimestamp
       transactionHash
     }
-    roleAdminChangeds(
-      first: 10
-      orderBy: blockTimestamp
-      orderDirection: desc
-    ) {
+    roleAdminChangeds(first: 10, orderBy: blockTimestamp, orderDirection: desc) {
       id
       role
       previousAdminRole
