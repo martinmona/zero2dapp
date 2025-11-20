@@ -8,9 +8,9 @@ dataSources:
     name: BuenoToken
     network: celo
     source:
-      address: "0xCFA45ECA955dd195b5b5Fc0E40d1A1B06f16793C"
+      address: "0xB7C35b5f0f3DCB7d2E38cdD92a6E8610ec9eDB45"
       abi: BuenoToken
-      startBlock: 50636395
+      startBlock: 51747334
     mapping:
       kind: ethereum/events
       apiVersion: 0.0.9
